@@ -364,7 +364,7 @@ def main():
 
 ## Appendix: Embedded Metrics Logs
 
-{f"### 5-Member Inter-Annotator Agreement\\n```text\\n{iaa_txt.strip()}\\n```\\n" if iaa_txt else ""}### Preprocessing Summary
+{iaa_section}### Preprocessing Summary
 ```text
 {pre_txt.strip()}
 ```

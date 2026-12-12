@@ -58,7 +58,7 @@
 | **Task 2: Preprocessing** | `deliverables/cleaned_comments.csv`<br>`deliverables/preprocessing_summary.txt` | 11,969 cleaned comments with `text_clean`, `tokens`, `tokens_no_stop`, `text_lemmatized` |
 | **Task 3: Lexicon Sentiment** | `deliverables/lexicon_results.csv`<br>`deliverables/charts/lexicon_*.png` | VADER, TextBlob, and AFINN polarity scores, labels, agreement matrix & language diagnostics |
 | **Task 4: ML Sentiment** | `deliverables/ml_results.txt`<br>`deliverables/confusion_matrix.png` | TF-IDF (1–2 grams) + Logistic Regression & Multinomial Naive Bayes metrics + confusion matrices |
-| **Task 5 & 6: Analysis & Slides** | `deliverables/comparative_analysis.md`<br>`deliverables/charts/*.png` | Task 5 Q&A, 9-slide Task 6 outline, disagreement case studies, Page 5 Lab Form notes |
+| **Task 5 & 6: Analysis & Slides** | `deliverables/comparative_analysis.md`<br>`deliverables/CS412_PIT_Presentation.pptx`<br>`deliverables/charts/*.png` | Task 5 Q&A, 13-slide presentation deck (built via `src/06_deliverables/build_presentation.py`), disagreement case studies, Page 5 Lab Form notes |
 
 ---
 
@@ -82,7 +82,8 @@ sara-impeachment-affective-pit/
 │   ├── 02_preprocessing/           # clean_comments.py (cleaning, tokenization, EN/FIL stopwords, lemmatization)
 │   ├── 03_lexicon/                 # run_lexicons.py (VADER, TextBlob, AFINN)
 │   ├── 04_modeling/                # prepare_annotation_sheets.py, merge_annotations.py, train_ml_models.py
-│   └── 05_analysis/                # comparative_analysis.py
+│   ├── 05_analysis/                # comparative_analysis.py
+│   └── 06_deliverables/            # build_presentation.py (13-slide PowerPoint builder)
 ├── tests/
 │   └── verify_deliverables.py      # Automated ethics, schema, NLP, ML, and annotation-sheet checks
 ├── run_pipeline.py                 # Single-command runner for Stages 1b -> 5

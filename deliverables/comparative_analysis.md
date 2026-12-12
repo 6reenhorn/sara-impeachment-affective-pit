@@ -124,7 +124,9 @@
 
 ## Appendix: Embedded Metrics Logs
 
-### 5-Member Inter-Annotator Agreement\n```text\n=== 5-Member Inter-Annotator Agreement Report ===
+### 5-Member Inter-Annotator Agreement
+```text
+=== 5-Member Inter-Annotator Agreement Report ===
 Shared calibration items: 50
 5-Rater Fleiss' Kappa:    0.8409
 
@@ -146,7 +148,10 @@ Merged Gold Standard Rows: 1,050
 Label Distribution:
   Negative  :  739 (70.4%)
   Neutral   :  213 (20.3%)
-  Positive  :   98 (9.3%)\n```\n### Preprocessing Summary
+  Positive  :   98 (9.3%)
+```
+
+### Preprocessing Summary
 ```text
 === Stage 2: Unified NLP Preprocessing Summary ===
 
